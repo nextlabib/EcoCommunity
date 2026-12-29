@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$host = 'localhost';
+ = 'localhost';
 $db   = 'your_database_name';
 $user = 'your_database_username';
 $pass = 'your_database_password';
