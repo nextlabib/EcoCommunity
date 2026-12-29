@@ -14,7 +14,15 @@ Administrators can manage users, assign tasks, monitor recycling activities, and
 
 ## 🛠 Technologies Used
 
-
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- MySQL
+- Bootstrap-free custom frontend
+- XAMPP
+- InfinityFree Hosting
+- Git & GitHub
 
 ## 👥 User Roles
 
