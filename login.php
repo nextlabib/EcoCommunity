@@ -7,4 +7,4 @@ if($_SERVER['REQUEST_METHOD']==='POST'){verify_csrf();$email=strtolower(post_str
 }
 layout_start('Welcome back');if($error)echo '<div class="alert error">'.e($error).'</div>';?>
 <form class="panel form" method="post"><input type="hidden" name="csrf" value="<?=e(csrf_token())?>"><div class="field"><label>Email</label><input type="email" name="email" required></div><div class="field"><label>Password</label><input type="password" name="password" required></div><button>Sign in</button><p class="small muted">New resident? <a href="register.php">Create an account</a></p></form>
-<?php layout_end();?>
+<?php layout_();?>
