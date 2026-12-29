@@ -1,46 +1,106 @@
-# EcoCommunity — Waste Management & Recycling Reward System
+# ♻ EcoCommunity — Community Waste Management System
 
-A PHP + MySQL academic project starter built with HTML5, CSS3 and vanilla JavaScript.
+A web-based Community Waste Management and Recycling Reward System developed using HTML, CSS, JavaScript, PHP and MySQL.
 
-## Requirements
-- XAMPP (Apache, PHP 8+ recommended, MySQL/MariaDB)
-- Browser
+## 🌐 Live Website
 
-## Installation
-1. Extract this folder into `C:\xampp\htdocs\`.
-2. Start Apache and MySQL in XAMPP.
-3. Open `http://localhost/phpmyadmin`.
-4. Import `database/waste_management.sql`.
-5. Check MySQL settings in `config/database.php` (default XAMPP root user with blank password).
-6. Open `http://localhost/waste-management/`.
-7. Register a resident account.
+https://ecocommunity.42web.io/
 
-## Create the first administrator
-For safety, admin accounts are not publicly registerable. Register a resident, then run this SQL in phpMyAdmin, replacing the email with the registered account email:
+## 📌 Project Overview
 
-```sql
-UPDATE users SET role='admin' WHERE email='your-email@example.com';
-```
+EcoCommunity is designed to make community waste management easier and more organized. Residents can submit waste collection requests, report waste-related problems, and participate in recycling activities to earn reward points.
 
-Sign out and sign in again. Use Admin > User management to create collector accounts.
+Administrators can manage users, assign tasks, monitor recycling activities, and manage rewards through a centralized dashboard.
 
-## Included workflows
-- Resident registration and login
-- Role-based dashboards (resident, collector, admin)
-- Waste collection request submission and collector assignment
-- Waste problem reports with optional image upload and admin status updates
-- Recycling request submission, assignment and collector verification
-- Points calculated from verified weight and category rate
-- Points history
-- Reward catalogue and redemption requests
-- Admin approval/rejection of redemptions with transactional balance and stock updates
-- Basic category and reward management
-- Recycling summary report
+## 🛠 Technologies Used
 
-## Important notes
-- This is a locally runnable academic project baseline, not a production deployment.
-- Change default database credentials before deployment.
-- Configure HTTPS, backups, stricter rate limiting, audit logs, privacy policy and production upload isolation before public hosting.
-- The database import script resets tables with the same names. Do not import it into a database containing data you need.
-- No real SMS/email notifications, maps, payment processing or external collection scheduling are included.
-- Points are calculated using `floor(verified_weight * points_per_kg)`.
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- MySQL
+- Bootstrap-free custom frontend
+- XAMPP
+- InfinityFree Hosting
+- Git & GitHub
+
+## 👥 User Roles
+
+### 1. Admin
+- Manage users and user roles
+- Manage waste categories
+- Manage collection and recycling requests
+- Assign tasks to collectors
+- Review waste reports
+- Manage rewards and redemption requests
+- View recycling reports
+
+### 2. Resident
+- Register and login
+- Submit waste collection requests
+- Submit recycling requests
+- Report waste-related problems
+- View points history
+- Browse and redeem rewards
+
+### 3. Collector
+- View assigned tasks
+- Manage assigned collection activities
+- Verify recycling requests
+- Update task status
+
+## ✨ Key Features
+
+- Role-based authentication
+- Waste collection management
+- Recycling request management
+- Waste problem reporting
+- Image upload support
+- Collector task assignment
+- Reward points calculation
+- Points history tracking
+- Reward redemption system
+- Admin dashboard and reports
+
+## 💻 Local Installation
+
+### Requirements
+- XAMPP
+- PHP 8+ recommended
+- MySQL or MariaDB
+- Modern web browser
+
+### Setup
+1. Clone or download this repository.
+2. Place the project inside `C:\xampp\htdocs\`.
+3. Start Apache and MySQL from XAMPP.
+4. Create a MySQL database named `waste_management`.
+5. Import the project database SQL backup (provided separately).
+6. Configure your database credentials in `config/database.php`.
+7. Open `http://localhost/waste-management/` in your browser.
+
+## 🔐 Security Notes
+
+- Never upload real database passwords or credentials to GitHub.
+- Keep database backups private.
+- Use strong administrator passwords.
+- Validate user inputs and uploaded files.
+- Disable PHP error display on public hosting.
+
+## 🚀 Deployment
+
+The project is deployed using InfinityFree free hosting.
+
+Live URL: https://ecocommunity.42web.io/
+
+## 🎓 Academic Project
+
+This project was developed as an academic project to demonstrate practical implementation of web development, database management, authentication, and role-based system design.
+
+## 👨‍💻 Developer
+
+**AL LABIB**
+
+GitHub: https://github.com/nextlabib
+
+Repository: https://github.com/nextlabib/EcoCommunity
