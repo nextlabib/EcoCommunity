@@ -1,0 +1,4 @@
+<?php require_once __DIR__.'/includes/bootstrap.php'; layout_start('A cleaner community starts here'); ?>
+<section class="hero"><p class="eyebrow">RECYCLE · REPORT · REWARD</p><h1>Make your community cleaner, one action at a time.</h1><p>Submit waste collection requests, report local waste problems, recycle eligible materials and earn points after a collector verifies your contribution.</p><div class="actions"><a class="btn" href="register.php">Join the community</a><a class="btn secondary" href="login.php">Sign in</a></div></section>
+<div class="grid"><div class="card"><h2>Request collection</h2><p class="muted">Schedule a waste pickup at your preferred address and date.</p></div><div class="card"><h2>Report a problem</h2><p class="muted">Notify the community team about waste-related issues.</p></div><div class="card"><h2>Earn rewards</h2><p class="muted">Get points for verified recyclable materials and redeem rewards.</p></div></div>
+<?php layout_end(); ?>
